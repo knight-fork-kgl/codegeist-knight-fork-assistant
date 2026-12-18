@@ -36,4 +36,5 @@ user, exactly as they appear in Jira itself.
 
 ## Contact
 
-Questions about this policy: kurokurokuroppi@gmail.com
+Questions about this policy: please open an issue at
+https://github.com/knight-fork-kgl/codegeist-knight-fork-assistant/issues
