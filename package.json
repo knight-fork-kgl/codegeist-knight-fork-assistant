@@ -1,0 +1,1 @@
+{"dependencies":{"@forge/api":"^5.0.0","@forge/react":"^11.0.0","@forge/resolver":"^1.6.0","react":"^18.3.1"},"description":"Knight Fork Assistant - a Forge app that turns any Jira issue into a ready-to-work checklist and a one-glance summary.","name":"knight-fork-assistant","private":true,"version":"1.0.0"}
